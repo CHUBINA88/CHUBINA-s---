@@ -1,0 +1,72 @@
+
+
+footer {
+    width: 100%;
+    min-height: 15%;
+    background-color:  rgb(4, 4, 165);
+    display: flex;
+    flex-direction: column;
+    
+
+    .footer-up {
+        width: 100%;
+       min-height: 80%;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        color: white;
+
+
+        div {
+            display: flex;
+            flex-direction: column;
+            font-size: 1.3rem;
+            gap: 1rem;
+
+
+           
+        }
+
+        .icons {
+            display: flex;
+            flex-direction: row;
+            font-size: 1.4rem;
+            color: white;
+     
+        }
+
+
+        img {
+             width: 5rem;
+        height: 5rem;
+        border-radius: 50%;
+        cursor: pointer;
+
+        }
+
+        b {
+            &:hover {
+                color: red;
+            }
+        }
+
+
+        
+    }
+
+
+    .footer-down {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+         padding: 8px;
+         color: white;
+
+
+
+         span {
+            color: orange;
+         }
+    }
+}
+

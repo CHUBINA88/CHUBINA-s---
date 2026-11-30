@@ -1,0 +1,196 @@
+header {
+  width: 100%;
+  min-height: 5%;
+  background-color: rgb(4, 4, 165);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  padding: 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  overflow: hidden;
+}
+header img {
+  max-width: 5rem;
+  min-height: 5rem;
+  border-radius: 50%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  cursor: pointer;
+}
+header .navbar {
+  flex-wrap: wrap;
+  display: flex;
+  gap: 1rem;
+  width: 32rem;
+  font-size: 1.2rem;
+}
+header .navbar a {
+  color: white;
+  text-decoration: none;
+}
+header .navbar a:hover {
+  color: red;
+}
+header .app {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  cursor: pointer;
+}
+header .app button {
+  border-radius: 10px;
+  background-color: rgba(58, 58, 58, 0.685);
+  color: white;
+  height: 2.5rem;
+  width: 6rem;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+header .app i {
+  display: flex;
+  font-size: 1.5rem;
+  color: white;
+}
+
+footer {
+  width: 100%;
+  min-height: 15%;
+  background-color: rgb(4, 4, 165);
+  display: flex;
+  flex-direction: column;
+}
+footer .footer-up {
+  width: 100%;
+  min-height: 80%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  color: white;
+}
+footer .footer-up div {
+  display: flex;
+  flex-direction: column;
+  font-size: 1.3rem;
+  gap: 1rem;
+}
+footer .footer-up .icons {
+  display: flex;
+  flex-direction: row;
+  font-size: 1.4rem;
+  color: white;
+}
+footer .footer-up img {
+  width: 5rem;
+  height: 5rem;
+  border-radius: 50%;
+  cursor: pointer;
+}
+footer .footer-up b:hover {
+  color: red;
+}
+footer .footer-down {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px;
+  color: white;
+}
+footer .footer-down span {
+  color: orange;
+}
+
+.container-index1 {
+  height: 400vh;
+  display: flex;
+  flex-direction: column;
+}
+.container-index1 main {
+  height: 80%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.container-index1 main .fotoebi {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 50%;
+  width: 100%;
+  gap: 3rem;
+}
+.container-index1 main .fotoebi .foto1 {
+  animation: move 2s;
+}
+.container-index1 main .fotoebi .foto2 {
+  animation: qvemodanzemot 2s;
+}
+.container-index1 main .fotoebi .foto3 {
+  animation: move2 2s;
+}
+.container-index1 main .fotoebi img {
+  height: 50%;
+  width: 30%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border: 3px dashed blue;
+  transition: 0.5s;
+}
+.container-index1 main .fotoebi img:hover {
+  scale: 1.2;
+}
+.container-index1 main .baneri {
+  height: 50%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container-index1 main .baneri img {
+  height: 90%;
+  width: 90%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+@keyframes move {
+  from {
+    transform: translateX(-10rem);
+  }
+  to {
+    transform: translateX(0rem);
+  }
+}
+@keyframes qvemodanzemot {
+  from {
+    transform: translateY(10rem);
+  }
+  to {
+    transform: translateY(0rem);
+  }
+}
+@keyframes move2 {
+  from {
+    transform: translateX(20rem);
+  }
+  to {
+    transform: translateY(0rem);
+  }
+}
+@media (max-width: 1056px) {
+  .footer-up, .footer-down, .fotoebi {
+    flex-direction: column;
+  }
+  .foto1, .foto2, .foto3 {
+    width: 90%;
+  }
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}/*# sourceMappingURL=style.css.map */
